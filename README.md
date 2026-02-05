@@ -63,10 +63,9 @@ Integrity Checksum: 9543857320846529  ← SAME ✅
 
 **⚠️ If Someone Modifies the Output:**
 ```
-# (User accidentally edits contract_redacted_rust.txt)
+# (User accidentally edits file_redacted_rust.txt)
 
-$ ./redaction_rust contract.txt
-Redaction complete. Output written to: contract_redacted_rust.txt
+Redaction complete. Output written to: file_redacted_rust.txt
 Integrity Checksum: 7284019356729481  ← DIFFERENT! ⚠️
 ```
 
